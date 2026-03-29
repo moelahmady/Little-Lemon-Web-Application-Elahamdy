@@ -1,0 +1,14 @@
+{% extends 'restaurant/base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+    <h2>Welcome to Little Lemon</h2>
+    <p>A family-owned Mediterranean restaurant, focused on traditional recipes served with a modern twist.</p>
+    <p>Use our API to browse the menu and book a table.</p>
+    <div class="api-links">
+        <a href="/api/menu/" class="btn">Menu API</a>
+        <a href="/tables/" class="btn">Table Booking API</a>
+        <a href="/auth/users/" class="btn">Register</a>
+    </div>
+</section>
+{% endblock %}

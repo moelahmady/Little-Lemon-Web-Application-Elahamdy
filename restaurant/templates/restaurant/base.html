@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon - {% block title %}Home{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'restaurant/css/style.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><h1>Little Lemon</h1></div>
+            <ul class="nav-links">
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About</a></li>
+                <li><a href="/api/menu/">Menu API</a></li>
+                <li><a href="/tables/">Bookings API</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>{% block content %}{% endblock %}</main>
+    <footer><p>&copy; 2024 Little Lemon Restaurant. All rights reserved.</p></footer>
+</body>
+</html>

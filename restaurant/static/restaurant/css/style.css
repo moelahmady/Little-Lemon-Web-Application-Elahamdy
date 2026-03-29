@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f4f4; color: #333; line-height: 1.6; }
+header { background: #495e57; padding: 1rem 2rem; }
+nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+.logo h1 { color: #f4ce14; font-size: 1.8rem; }
+.nav-links { list-style: none; display: flex; gap: 2rem; }
+.nav-links a { color: white; text-decoration: none; font-size: 1.1rem; }
+.nav-links a:hover { color: #f4ce14; }
+main { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; }
+.hero, .about { background: white; padding: 3rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.hero h2, .about h2 { color: #495e57; margin-bottom: 1rem; }
+.btn { display: inline-block; background: #f4ce14; color: #333; padding: 0.8rem 2rem; border: none; border-radius: 5px; text-decoration: none; font-weight: bold; margin: 0.5rem; }
+.btn:hover { background: #e0b800; }
+.api-links { margin-top: 1.5rem; }
+footer { background: #495e57; color: white; text-align: center; padding: 1.5rem; margin-top: 2rem; }
